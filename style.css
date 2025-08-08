@@ -1,0 +1,312 @@
+/* General resets and body */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.navbar-nav .nav-link {
+  margin-right: 10px;
+}
+
+.blink_me {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.nav-item.position-relative .new-tag-img {
+  position: absolute;
+  bottom: calc(100% - 29px);
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 5px;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 220px;
+  height: 100%;
+  background: white;
+  transition: 0.3s;
+  z-index: 1050;
+  padding: 1rem;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.close-btn {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-nav li {
+  margin: 10px 0;
+}
+
+/* Hero Section */
+.main-section {
+  background-color: #001f3f;
+  min-height: 100vh;
+}
+
+.hero {
+  background: url('GIGM hero background.jpg') center center/cover no-repeat;
+  min-height: 90vh;
+}
+
+.hero-text-wrapper {
+  padding-top: 200px;
+}
+
+.booking-box {
+  background: rgba(135, 206, 235, 0.3);
+  border-radius: 15px;
+  backdrop-filter: blur(4px);
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Booking Form styles */
+.custom-tabs {
+  border-bottom: none !important;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+
+.custom-tabs .nav-link {
+  color: rgba(255, 255, 255, 0.7);
+  background-color: transparent;
+  border: none;
+}
+
+.custom-tabs .nav-link.active {
+  background-color: transparent !important;
+  color: white;
+  border-bottom: 3px solid red;
+  font-weight: bold;
+}
+
+.btn-outline-light {
+  color: white;
+  border: 1px solid white;
+}
+
+.dark-select,
+.dark-input {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #ccc;
+}
+
+.dark-select option {
+  background-color: #000;
+  color: white;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+/* Trip price & card slider section */
+.trip-price-text {
+  margin-top: 100px;
+}
+
+.trip-price-text h1 {
+  font-size: 50px;
+}
+
+.card-slider {
+  overflow: hidden;
+  gap: 1rem;
+}
+
+.trip-card {
+  flex: 0 0 auto;
+  width: 205px;
+  height: 350px;
+  margin-right: 1rem;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: flex-end;
+  transition: transform 0.3s ease;
+}
+
+.trip-overlay {
+  width: 100%;
+  backdrop-filter: blur(6px);
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+}
+
+.trip-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.trip-overlay .btn {
+  font-size: 13px;
+  padding: 8px 14px;
+  font-weight: 500;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Appvantage Section */
+.bg-lightblue {
+  background-color: #5ca9f0;
+  height: 350px;
+}
+
+ Wallet Section
+.wallet-section {
+  background-color: white;
+}
+
+.wallet-section h1 {
+  font-size: 2rem;
+}
+
+.wallet-section h5 {
+  font-size: 13px;
+}
+
+.wallet-img {
+  width: 400px;
+  height: 40vh; 
+}
+.wallet-second-row{
+  background-color: #e6f4ff;
+  padding: 40px 20px;
+  position: relative;
+  overflow: visible;
+}
+
+
+.sky-box {
+  background-color: #5ca9f0;
+  color: black;
+  width: 35vh;
+  height: calc(50vh + 20px);
+  border-radius: 5px;
+  position: relative;
+} 
+
+.overlap-box {
+  margin-top: -10px;
+}
+
+.sky-box h2 {
+  font-size: 2.2rem;
+  padding-bottom: 25px;
+}
+
+.sky-box p {
+  margin: 0 0 10px;
+}
+
+.sky-box .btn {
+  background-color: red;
+  color: white;
+}
+
+.blue-bg {
+  width: 100%;
+}
+
+.businessman-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+} 
+/* Footer */
+.main-footer {
+  background-color: white;
+}
+
+.main-footer ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+.main-footer ul li a:hover {
+  text-decoration: underline;
+}
+
+.licensed-box span {
+  font-size: 14px;
+  color: black;
+}
+
+#scrollTopArrow {
+  width: 25px; /* reduced size */
+  cursor: pointer;
+  position: absolute;
+  bottom: 90px; /* push it higher above the line */
+  right: 20px;
+}
+
+#scrollTopArrow:hover {
+  animation: shake 0.5s infinite;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-3px); }
+  100% { transform: translateX(0); }
+}
+
+.footer-dotted-line {
+  border: none;
+  border-top: 3px dotted #5ca9f0; /* thicker and more visible */
+  width: 100%;
+  margin-top: 40px; /* less space above line since arrow is above it */
+}
+
+
+.footer-bottom-text {
+  font-size: 14px;
+  color: black;
+}
+
